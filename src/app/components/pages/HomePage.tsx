@@ -20,8 +20,8 @@ import { ImageWithFallback } from "../figma/ImageWithFallback";
 import ABOUT_IMG from "../../../assests/ebuka.jpeg";
 import firm from "../../../assests/firm.avif";
 
-const HERO_IMG = firm 
-  
+const HERO_IMG = firm;
+
 const trustStats = [
   { icon: Award, label: "Years of Experience", value: "18+" },
   { icon: Scale, label: "Successful Cases", value: "2,500+" },
@@ -247,7 +247,7 @@ export function HomePage() {
                 <h2 className="text-navy mb-6">A Legacy of Legal Excellence</h2>
                 <div className="w-12 h-0.5 bg-gold mb-6" />
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Founded in 2008, katenathan & Partners has grown to become one
+                  Founded in 2017, katenathan & Partners has grown to become one
                   of the most trusted law firms in Aba and across Southeastern
                   Nigeria. We combine deep legal knowledge with a client-first
                   approach to deliver outcomes that matter.

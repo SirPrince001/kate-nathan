@@ -50,7 +50,7 @@ const values = [
 
 const timeline = [
   {
-    year: "2008",
+    year: "2017",
     title: "Firm Founded",
     desc: "katenathan & Partners was established in Aba, Abia State.",
   },
@@ -112,7 +112,7 @@ export function AboutPage() {
               <h2 className="text-navy mb-6">The Firm Story</h2>
               <div className="w-12 h-0.5 bg-gold mb-6" />
               <p className="text-muted-foreground leading-relaxed mb-4">
-                katenathan & Partners was founded in 2008 with a clear mission:
+                katenathan & Partners was founded in 2017 with a clear mission:
                 to provide accessible, high-quality legal services to
                 individuals and businesses in Aba and across Nigeria. What began
                 as a modest practice has grown into a respected firm known for

@@ -38,7 +38,7 @@ export function Footer() {
             </div>
             <p className="text-sm text-white/60 leading-relaxed">
               A premier law firm based in Aba, Nigeria, delivering trusted legal
-              representation with integrity, justice, and excellence since 2008.
+              representation with integrity, justice, and excellence since 2017.
             </p>
           </div>
 
